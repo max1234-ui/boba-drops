@@ -1,9 +1,41 @@
 img {
-    width: 200px;
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
 }
 body {
     text-align: center;
     font-family: 'Arial';
     background: azure;
     color: purple;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 400px);
+    justify-content: center;
+    gap: 24px;
+    margin-top: 20px;
+    
+.galleryphoto {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    border: 2px solid orange;
+    overflow: hidden;
+}
+
+.caption {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-size: 18px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
 }
