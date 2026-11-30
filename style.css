@@ -6,8 +6,8 @@ img {
 }
 body {
     text-align: center;
-    font-family: 'Arial';
-    background: azure;
+    font-family: 'Fredoka', sans-serif;
+    background: red;
     color: purple;
 }
 
@@ -38,4 +38,8 @@ body {
     font-size: 18px;
     opacity: 0;
     transition: opacity 0.2s ease;
+}
+
+.galleryphoto:hover .caption {
+    opacity: 1;
 }
