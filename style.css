@@ -4,6 +4,7 @@ img {
     object-fit: cover;
     display: block;
 }
+
 body {
     text-align: center;
     font-family: 'Fredoka', sans-serif;
@@ -18,7 +19,8 @@ body {
     justify-content: center;
     gap: 24px;
     margin-top: 20px;
-    
+}
+
 .galleryphoto {
     position: relative;
     width: 400px;
